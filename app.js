@@ -12,7 +12,7 @@ app.get("/", (req, res) => {
   res.json({ message: "Welcome to ContactBook application." });
 });
 
-// Có thể import thêm routes ở đây sau này
-// require("./app/routes/contact.routes")(app);
-
+// Routes
+const contactRoutes = require("./app/routes/contract.route");
+app.use("/api/contacts", contactRoutes);
 module.exports = app;
